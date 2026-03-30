@@ -23,7 +23,7 @@ Front-end Developer | Passionate about building modern, performant, and intuitiv
 
 [![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/viniciussantos31/)
 [![Instagram](https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/oiviniciusst/)
-[![Portfolio](https://img.shields.io/badge/-Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)](https://viniciussantos.dev)
+[![Portfolio](https://img.shields.io/badge/-Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white)]([https://www.github.com/viniciussantos31/repo](https://github.com/ViniciusSantos31?tab=repositories))
 
 ---
 
