@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="248" viewBox="0 0 880 248" role="img" aria-label="Vinicius Santos, fundador da Vorynt">
+  <style>
+    .bg { fill: #0e1424; }
+    .glow { fill: #8eb6ff; opacity: 0.16; }
+    .rule { stroke: #8eb6ff; stroke-width: 2; opacity: 0.85; }
+    .kicker { font: 600 13px Segoe UI, sans-serif; letter-spacing: 3px; fill: #8eb6ff; }
+    .name { font: 700 46px Segoe UI, sans-serif; fill: #f5f7fb; }
+    .role { font: 400 18px Segoe UI, sans-serif; fill: #c5d0e6; }
+    .pill { fill: #182033; stroke: #2c3b5e; }
+    .pill-text { font: 600 13px Segoe UI, sans-serif; fill: #d5e2ff; }
+  </style>
+  <rect class="bg" width="880" height="248" rx="22"/>
+  <circle class="glow" cx="760" cy="36" r="120"/>
+  <circle class="glow" cx="80" cy="220" r="90"/>
+  <line class="rule" x1="48" y1="46" x2="168" y2="46"/>
+  <text class="kicker" x="48" y="78">SOFTWARE HOUSE</text>
+  <text class="name" x="48" y="132">Vinicius Santos</text>
+  <text class="role" x="48" y="166">Fundador da Vorynt · sistemas sob medida, do requisito à produção</text>
+  <rect class="pill" x="48" y="190" width="92" height="30" rx="15"/>
+  <text class="pill-text" x="68" y="210">Next.js</text>
+  <rect class="pill" x="150" y="190" width="118" height="30" rx="15"/>
+  <text class="pill-text" x="168" y="210">TypeScript</text>
+  <rect class="pill" x="278" y="190" width="86" height="30" rx="15"/>
+  <text class="pill-text" x="298" y="210">React</text>
+  <rect class="pill" x="374" y="190" width="78" height="30" rx="15"/>
+  <text class="pill-text" x="392" y="210">Node</text>
+</svg>
